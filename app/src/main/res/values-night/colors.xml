@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lemon_bg">#1C1921</color>
+    <color name="lemon_topbar_bg">#B89B1E</color>
+    <color name="lemon_topbar_text">#141218</color>
+    <color name="lemon_card_bg">#2A3F35</color>
+    <color name="lemon_text">#EAE6F2</color>
+</resources>
